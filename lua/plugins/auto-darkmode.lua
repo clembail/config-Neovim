@@ -36,7 +36,7 @@ return {
 
       set_dark_mode = function()
         vim.api.nvim_set_option_value("background", "dark", {})
-        vim.cmd("colorscheme catppuccin-mocca")
+        vim.cmd("colorscheme carbonfox")
       end,
 
       set_light_mode = function()
